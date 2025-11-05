@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+scrapy
+beautifulsoup4
+lxml
+kafka-python
+pymongo
+sentence-transformers
+pymilvus
+langchain
+openai
+python-jose[cryptography]
+passlib[bcrypt]
+slowapi
+prometheus-client
+readability-lxml
